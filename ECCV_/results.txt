@@ -1,0 +1,99 @@
+
+aniketag@utlan-Latitude-7420:~/Documents/iamCode$ /bin/python3 /home/aniketag/Documents/iamCode/ECCV_/superWeights_1_2_4__.py
+
+===== BASELINE =====
+Baseline loss: 0.022617890156368038
+
+===== METHOD: GACS =====
+Superweight index          : (0, 201)
+Remove superweight loss    : 0.06520360040727165
+Remove random W3 loss      : 0.02304352884594787
+Quantize ALL loss          : 28.961027775840492
+Quantize except SW loss    : 0.4868357891848782
+Random index used          : (0, 425)
+
+===== METHOD: NSS =====
+Superweight index          : (0, 243)
+Remove superweight loss    : 0.03663828227301967
+Remove random W3 loss      : 0.02264593540570514
+Quantize ALL loss          : 28.961027775840492
+Quantize except SW loss    : 0.5429957118970755
+Random index used          : (0, 318)
+
+===== METHOD: RCS =====
+Superweight index          : (0, 397)
+Remove superweight loss    : 0.05584092709515212
+Remove random W3 loss      : 0.022671494771514752
+Quantize ALL loss          : 28.961027775840492
+Quantize except SW loss    : 0.4760672730111439
+Random index used          : (0, 255)
+
+===== METHOD: ITS-C =====
+Superweight index          : (0, 201)
+Remove superweight loss    : 0.06520360040727165
+Remove random W3 loss      : 0.022624607034296564
+Quantize ALL loss          : 28.961027775840492
+Quantize except SW loss    : 0.4868357891848782
+Random index used          : (0, 134)
+
+===== SUPERWEIGHT-ONLY LAST-LAYER EXPERIMENT =====
+GACS  | only superweight loss : 41.475481387459496
+NSS   | only superweight loss : 42.30618698058936
+RCS   | only superweight loss : 41.72125864171636
+ITS-C | only superweight loss : 41.475481387459496
+aniketag@utlan-Latitude-7420:~/Documents/iamCode$ 
+
+===== BASELINE =====
+Baseline loss: 0.010439267016329128
+Quantize ALL loss: 1.491488103482742
+
+===== METHOD: GACS =====
+Single superweight index     : (0, 61)
+Remove single SW loss        : 0.1330870507455237
+Remove random loss           : 0.010443586618368847
+Only single SW kept loss     : 5.642116849341921
+Quantize except single SW    : 0.6248873882502166
+Top-10% count                : 10
+Remove top-10% loss          : 1.6407898644439762
+Remove random top-10% loss   : 0.022705789407304094
+Only top-10% kept loss       : 1.8050841776568327
+Quantize except top-10% loss : 1.253565100619689
+
+===== METHOD: NSS =====
+Single superweight index     : (0, 80)
+Remove single SW loss        : 0.01043503516833511
+Remove random loss           : 0.022749506279904422
+Only single SW kept loss     : 6.822487379650888
+Quantize except single SW    : 0.6234986069621861
+Top-10% count                : 10
+Remove top-10% loss          : 0.340907457047198
+Remove random top-10% loss   : 0.013822124990666988
+Only top-10% kept loss       : 5.055927998333257
+Quantize except top-10% loss : 0.20793272576779417
+
+===== METHOD: RCS =====
+Single superweight index     : (0, 61)
+Remove single SW loss        : 0.1330870507455237
+Remove random loss           : 0.010578903988432541
+Only single SW kept loss     : 5.642116849341921
+Quantize except single SW    : 0.6248873882502166
+Top-10% count                : 10
+Remove top-10% loss          : 1.6407898644439762
+Remove random top-10% loss   : 0.05637844906618891
+Only top-10% kept loss       : 1.8050841776568327
+Quantize except top-10% loss : 1.253565100619689
+
+===== METHOD: ITS-C =====
+Single superweight index     : (0, 0)
+Remove single SW loss        : 0.010439109265533635
+Remove random loss           : 0.015749018502704205
+Only single SW kept loss     : 6.8232844627523095
+Quantize except single SW    : 0.624886776344411
+Top-10% count                : 10
+Remove top-10% loss          : 0.025419342000269855
+Remove random top-10% loss   : 0.05157468584658211
+Only top-10% kept loss       : 6.296498322501283
+Quantize except top-10% loss : 0.44922166542158787
+
+===== EXECUTION TIME =====
+Total execution time (minutes): 0.25
